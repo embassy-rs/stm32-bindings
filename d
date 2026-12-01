@@ -4,7 +4,7 @@ set -e
 cd $(dirname $0)
 
 CMD=$1
-WBA_REV=v1.10.0
+WBA_REV=v1.11.0
 WB_REV=v1.24.0
 XCUBE_IP_REV=v1.0.0
 shift
