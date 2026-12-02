@@ -1,13 +1,13 @@
 [package]
 name = "stm32-bindings-gen"
-version = "0.3.1"
+version = "0.4.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 
 
 [dependencies]
 regex = "1.12.3"
-serde = { version = "1.0.228", features = [ "derive" ] }
+serde = { version = "1.0.228", features = ["derive"] }
 serde_json = "1.0.150"
 proc-macro2 = "1.0.106"
 bindgen = "0.72.1"
